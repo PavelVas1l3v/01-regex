@@ -1,0 +1,13 @@
+{
+  "name": "01-regex",
+  "version": "1.0.0",
+  "description": "regex in js",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "author": "pavel",
+  "devDependencies": {
+    "jest": "^30.2.0"
+  }
+}
