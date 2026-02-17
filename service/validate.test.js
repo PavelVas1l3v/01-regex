@@ -1,6 +1,6 @@
 
-const {validateEcmaScriptText, validateDomainZone,validateEmail}=require('./validate')
-const {describe,test}= require('@jest/globals')
+import {validateEcmaScriptText, validateDomainZone,validateEmail} from './validate'
+import {describe,test} from '@jest/globals'
 describe('validate',()=>{
     test('should return true if Ecmascript is provided',() =>{
         expect(validateEcmaScriptText('   ecmascript')).toBe(true)

@@ -2,9 +2,10 @@
   "name": "01-regex",
   "version": "1.0.0",
   "description": "regex in js",
+  "type": "module",
   "main": "index.js",
   "scripts": {
-    "test": "jest"
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js"
   },
   "author": "pavel",
   "devDependencies": {

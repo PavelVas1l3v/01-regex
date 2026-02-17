@@ -15,4 +15,4 @@ const validateEmail=text =>{
 }
 
 
-module.exports = {validateEcmaScriptText,validateDomainZone,validateEmail}
+export {validateEcmaScriptText,validateDomainZone,validateEmail}
